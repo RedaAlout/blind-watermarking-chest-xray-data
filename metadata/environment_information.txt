@@ -1,0 +1,43 @@
+ENVIRONMENT INFORMATION
+=======================
+
+1. Run that produced the archived files (version 3)
+---------------------------------------------------
+- One top-to-bottom run of the notebook in a single kernel session (execution counts
+  1-49 in order for cells 2-76, then 53 and 54 for cells 77-78; no error output).
+- Configuration file created 2026-12-03 12:27:27 (field "created_at" of
+  results/main_experiment/blind_ml_config.json).
+- Model training time: 8,508.44 s; main test evaluation: 7,718.76 s (outputs of cell 37).
+- Operating system: Windows (paths in the notebook outputs).
+- Hardware: NOT RECORDED (unknown). Run times are therefore machine-dependent.
+
+2. Python and packages of the run
+---------------------------------
+Source: the notebook metadata (Python version) and the output of the notebook's
+installation cell (cell 2), which prints the installed version of every package.
+The versions are identical to those of the run of version 2.
+
+Python 3.11.9
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.9.0
+scikit-image==0.26.0
+opencv-python==4.13.0.92
+PyWavelets==1.9.0
+pandas==3.0.3
+matplotlib==3.10.9
+joblib==1.5.3
+tqdm==4.70.1
+kagglehub==1.0.1
+kagglesdk==0.1.22
+pillow==12.2.0
+imageio==2.37.3
+networkx==3.6.1
+threadpoolctl==3.6.0
+
+3. Verification environment (not used to produce results)
+---------------------------------------------------------
+The independent recomputation of the summaries and the rebuild of the split lists
+(2026-12-04) were done with Python 3.12.10, numpy 2.3.5, pandas 3.0.2 and scipy 1.17.1, from the
+CSV files and the Kaggle file listing only, with the CSV files read with round-trip
+float parsing (see metadata/provenance_report.md, note 8).
