@@ -1,0 +1,47 @@
+ENVIRONMENT INFORMATION
+=======================
+
+1. Run that produced the archived files (version 4)
+---------------------------------------------------
+- One top-to-bottom run of the notebook in a single kernel session, including the
+  training of both tree ensembles (cell 37). The archived notebook keeps the saved outputs
+  of that session; its execution counts run from 1 to 53 in cell order, then 55.
+- Model training time: 8,378.39 s; main test evaluation: 9,073.74 s (outputs of cell 37).
+- Model file written by cell 37: results/blind_extractors.pkl.gz, last modified
+  2026-12-11 17:09 (local time, UTC+00:00). The result files are dated 2026-12-11 to
+  2026-12-12. The models are not part of this record.
+- Operating system: Windows (paths in the notebook outputs).
+- Hardware: NOT RECORDED (unknown). Run times are therefore machine-dependent.
+
+2. Python and packages of the run
+---------------------------------
+Source: the notebook metadata (Python version) and the output of the notebook's
+installation cell (cell 2), which prints the version of every package it installed.
+
+Python 3.13.17
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+scikit-image==0.26.0
+opencv-python==5.1.0.95
+PyWavelets==1.10.0
+pandas==3.1.2
+matplotlib==3.11.2
+joblib==1.6.0
+tqdm==4.70.1
+kagglehub==1.0.1
+kagglesdk==0.1.22
+pillow==13.0.0
+imageio==2.38.2
+networkx==3.7
+threadpoolctl==3.8.0
+
+3. Earlier run (version 3)
+--------------------------
+Version 3 of this record (commit 81fb3da0) holds the results of an earlier run with the
+same code and settings, configuration created 2026-12-03, under Python 3.11.9,
+numpy 2.4.4, scipy 1.17.1, scikit-learn 1.9.0, scikit-image 0.26.0,
+opencv-python 4.13.0.92, PyWavelets 1.9.0 and pandas 3.0.3 (training time 8,508.44 s).
+Its trained models were not kept. The vote-based main-evaluation outcomes of the two
+runs are identical on all 2,700 image-condition pairs; the tree-based outcomes and some
+other outcomes differ slightly (README, version 4 note).
