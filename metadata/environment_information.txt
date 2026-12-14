@@ -38,7 +38,7 @@ threadpoolctl==3.8.0
 
 3. Earlier run (version 3)
 --------------------------
-Version 3 of this record (commit 81fb3da0) holds the results of an earlier run with the
+Version 3 of this record (commit 81fb3da0, no longer in the repository) held the results of an earlier run with the
 same code and settings, configuration created 2026-12-03, under Python 3.11.9,
 numpy 2.4.4, scipy 1.17.1, scikit-learn 1.9.0, scikit-image 0.26.0,
 opencv-python 4.13.0.92, PyWavelets 1.9.0 and pandas 3.0.3 (training time 8,508.44 s).
