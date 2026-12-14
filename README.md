@@ -18,7 +18,7 @@ Version-4 modifications relative to the notebook outputs follow §12: in the res
 
 The paragraphs below were written for version 3 and describe that run where they give run dates, timings or software versions.
 
-**Version 3 (2026-12-04).** All result files and the notebook come from a complete new run of the research notebook (configuration created 2026-12-03 at 12:27:27), and the split lists were rebuilt for it. The covers are now split **by patient**: no patient appears in more than one of the training, validation and test sets. These files replace those of version 2 (2026-12-01) and version 1 (2026-11-12), which remain in the git history. What changed and why is described in §9 and in `metadata/provenance_report.md`.
+**Version 3 (2026-12-04).** All result files and the notebook come from a complete new run of the research notebook (configuration created 2026-12-03 at 12:27:27), and the split lists were rebuilt for it. The covers are now split **by patient**: no patient appears in more than one of the training, validation and test sets. These files replaced those of version 2 (2026-12-01) and version 1 (2026-11-12), which are no longer in this repository. What changed and why is described in §9 and in `metadata/provenance_report.md`.
 
 ---
 
