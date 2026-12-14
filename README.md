@@ -1,4 +1,4 @@
-# Research data: An Integrated Blind Wavelet-Domain Watermarking Framework for Chest Radiographs with Pilot-Based Rotation Synchronization and Error-Protected Text
+# Research data: Bit reliabilities for soft decoding and pilot synchronization in blind wavelet watermarking of chest radiographs
 
 **Authors:** Reda Alout and Habib Ayad, Laboratory of Computer Science, Artificial Intelligence and Cybersecurity, École Normale Supérieure de l'Enseignement Technique (ENSET), Hassan II University of Casablanca, BP 159, Boulevard Hassan II, Mohammedia, Morocco.
 
